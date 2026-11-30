@@ -5,3 +5,10 @@
 /_blog/*            /  301
 /README             /  301
 /README.md          /  301
+
+/servicios/branding /servicios/branding.html 200
+/servicios/diseno-web /servicios/diseno-web.html 200
+/servicios/software-ia /servicios/software-ia.html 200
+/presupuesto /presupuesto.html 200
+/productos /productos.html 200
+/academia /academia.html 200
