@@ -22,7 +22,7 @@ def head(title,desc,url,img,typ="website",extra=""):
 <link rel="stylesheet" href="/studio-2.css"><link rel="stylesheet" href="/blog.css">{extra}</head><body>'''
 NAV='''<header class="nav"><div class="container nav-inner"><a class="brand" href="/"><img src="/assets/cotinusa-logo-supreme.webp" alt="Logo COTINUSA"> COTINUSA <span class="gold">STUDIO</span></a><nav class="links" aria-label="Navegación principal"><a href="/#servicios">Servicios</a><a href="/#proyectos">Proyectos</a><a href="/blog">Blog</a><a href="/#contacto">Contacto</a><a href="/lanzamiento" class="gold" style="font-weight:700">Pack 490 €</a></nav></div></header>'''
 def footer():
-    return f'''<footer class="footer"><div class="container"><span>© {datetime.date.today().year} COTINUSA STUDIO · Ideas que visten marcas · Cádiz</span>{social_html()}<span><a href="/blog">Blog</a> · <a href="/privacidad">Aviso legal y privacidad</a></span></div></footer><a class="wa-float" href="https://wa.me/34640998402?text=Hola%2C%20vengo%20del%20blog%20de%20Cotinusa%20Studio" target="_blank" rel="noopener">WhatsApp</a></body></html>'''
+    return f'''<footer class="footer"><div class="container"><span>© {datetime.date.today().year} COTINUSA STUDIO · Ideas que visten marcas · Cádiz y Barcelona</span>{social_html()}<span><a href="/blog">Blog</a> · <a href="/privacidad">Aviso legal y privacidad</a></span></div></footer><a class="wa-float" href="https://wa.me/34640998402?text=Hola%2C%20vengo%20del%20blog%20de%20Cotinusa%20Studio" target="_blank" rel="noopener">WhatsApp</a></body></html>'''
 def body_html(blocks):
     out=[]
     for b in blocks:
@@ -46,7 +46,7 @@ for i,p in enumerate(posts):
 <section class="related"><h2>Sigue leyendo</h2><div class="post-grid">{relh}</div></section></main>'''+footer()
     open(os.path.join(ROOT,'blog',p['slug']+'.html'),'w',encoding='utf-8').write(page)
 cards=''.join(f'<a class="post-card" href="/blog/{p["slug"]}"><img loading="lazy" width="1600" height="1000" src="{p["image"]}" alt="{e(p["image_alt"])}"><div><span class="pill">{e(p["category"])} · {fecha(p["date"])}</span><h2>{e(p["title"])}</h2><p>{e(p["description"])}</p></div></a>' for p in posts)
-idx=head("Blog de branding, diseño web y SEO | Cotinusa Studio","Consejos prácticos de branding, diseño web, SEO local e inteligencia artificial para negocios. El blog de Cotinusa Studio, estudio creativo en Cádiz.",BASE+"/blog","/assets/og-image.jpg")+NAV+f'''<main class="container blog-index"><div class="eyebrow">COTINUSA / NOTICIAS Y BLOG</div><h1>Ideas para que tu negocio <span class="gold">se vea y venda.</span></h1><p class="lead">Branding, diseño web, SEO local e IA explicados sin tecnicismos.</p><div class="post-grid">{cards}</div></main>'''+footer()
+idx=head("Blog de branding, diseño web y SEO | Cotinusa Studio","Consejos prácticos de branding, diseño web, SEO local e inteligencia artificial para negocios. El blog de Cotinusa Studio, estudio creativo en Cádiz y Barcelona.",BASE+"/blog","/assets/og-image.jpg")+NAV+f'''<main class="container blog-index"><div class="eyebrow">COTINUSA / NOTICIAS Y BLOG</div><h1>Ideas para que tu negocio <span class="gold">se vea y venda.</span></h1><p class="lead">Branding, diseño web, SEO local e IA explicados sin tecnicismos.</p><div class="post-grid">{cards}</div></main>'''+footer()
 open(os.path.join(ROOT,'blog.html'),'w',encoding='utf-8').write(idx)
 # RSS
 def rfc(d): return datetime.datetime.strptime(d,'%Y-%m-%d').strftime('%a, %d %b %Y 09:00:00 +0100')
