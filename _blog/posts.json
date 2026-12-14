@@ -1,5 +1,34 @@
 [
 {
+ "slug": "web-lenta-movil-como-mejorarla",
+ "title": "Web lenta en el móvil: cómo comprobarla y mejorarla paso a paso",
+ "description": "Cómo saber si la web de tu negocio va lenta en el móvil con PageSpeed Insights y qué mejorar primero: imágenes, plantilla, plugins y alojamiento.",
+ "date": "2026-12-14",
+ "category": "Diseño web",
+ "image": "/assets/PROYECTOS/montenegro.webp",
+ "image_alt": "Web del proyecto Montenegro diseñada por Cotinusa Studio, vista optimizada para móvil",
+ "body": [
+  ["p","Tu cliente está en la cola del súper, en el autobús o en la terraza de un bar de Cádiz. Busca lo que vendes, toca tu web y… espera. La pantalla en blanco, la foto que no termina de salir, el botón que salta justo cuando iba a pulsarlo. Lo más probable es que vuelva atrás y toque el siguiente resultado."],
+  ["p","Una web lenta no se nota desde el ordenador de la oficina con buena conexión. Se nota en el móvil, con cobertura normal, que es justo donde te busca la mayoría de la gente. La buena noticia: comprobarlo es gratis y muchas mejoras no requieren rehacer la web."],
+  ["h2","Cómo saber si tu web va lenta"],
+  ["p","Google ofrece una herramienta gratuita, <a href=\"https://pagespeed.web.dev/\" rel=\"noopener\" target=\"_blank\">PageSpeed Insights</a>. Pegas la dirección de tu web, pulsas \"Analizar\" y te devuelve un informe para móvil y otro para ordenador. Fíjate primero en el de móvil."],
+  ["p","El informe tiene dos partes que conviene no confundir:"],
+  ["ul",["<strong>Datos de usuarios reales</strong>: lo que han vivido visitantes de verdad con Chrome. Solo aparece si tu web tiene suficiente tráfico; en webs pequeñas es normal que no salga.","<strong>Diagnóstico de laboratorio</strong>: una simulación con un móvil y una conexión de referencia. Da una nota de 0 a 100 y una lista de cosas a mejorar. Sirve para orientarte, pero la nota puede variar de una prueba a otra."]],
+  ["h2","Las tres métricas que mira Google"],
+  ["p","Google agrupa la experiencia de carga en las llamadas <a href=\"https://web.dev/articles/vitals\" rel=\"noopener\" target=\"_blank\">Core Web Vitals</a>. Traducidas a lenguaje de mostrador:"],
+  ["ul",["<strong>LCP (carga del contenido principal)</strong>: cuánto tarda en verse lo más grande de la pantalla, normalmente la foto o el titular de arriba. Google lo considera bueno si está en 2,5 segundos o menos.","<strong>INP (respuesta al tocar)</strong>: cuánto tarda la web en reaccionar cuando el usuario pulsa un botón o abre un menú. Bueno: 200 milisegundos o menos.","<strong>CLS (estabilidad visual)</strong>: si los elementos se mueven mientras carga, como ese botón que salta. Bueno: 0,1 o menos."]],
+  ["p","Google explica en su <a href=\"https://developers.google.com/search/docs/appearance/core-web-vitals\" rel=\"noopener\" target=\"_blank\">documentación para Search</a> que recomienda tener buenas Core Web Vitals, pero que no son lo único que cuenta: el contenido útil sigue mandando. Así que no te obsesiones con sacar un 100; piensa en que tu cliente no se aburra esperando."],
+  ["h2","Qué mejorar primero (de más fácil a más técnico)"],
+  ["ol",["<strong>Imágenes</strong>. Es el culpable más habitual. Fotos sacadas del móvil subidas tal cual, de varios megas, para mostrarse en un hueco pequeño. Redimensiónalas al tamaño en que se ven y guárdalas en un formato moderno como WebP. Herramientas gratuitas como Squoosh lo hacen en el navegador.","<strong>Vídeos y sliders en la portada</strong>. Un carrusel de cinco fotos enormes o un vídeo de fondo que se descarga entero lastran la primera impresión. Casi siempre funciona mejor una sola imagen buena y un titular claro.","<strong>Plugins y añadidos que no usas</strong>. En WordPress y similares es fácil acumular extensiones: chats, contadores, pop-ups, redes sociales… Cada una suma código. Revisa cuáles aportan algo y desactiva el resto.","<strong>Tipografías</strong>. Cargar cuatro o cinco fuentes distintas, cada una con varios grosores, pesa más de lo que parece. Con una o dos familias suele bastar, y además tu marca se verá más coherente.","<strong>Plantilla pesada</strong>. Algunos temas \"todo en uno\" traen de serie efectos y funciones que nunca vas a usar. Si la web ya nació así, a veces sale más a cuenta rehacerla ligera que parchearla.","<strong>Alojamiento</strong>. Si el servidor tarda en responder, todo lo demás llega tarde. Un hosting barato y saturado puede notarse; una caché bien configurada o una red de distribución (CDN) ayudan mucho."]],
+  ["h2","Errores que vemos a menudo"],
+  ["ul",["Mirar la web solo desde el ordenador y dar por hecho que en el móvil va igual.","Instalar un plugin \"para que la web vaya más rápida\" encima de otros diez plugins, en vez de quitar lo que sobra.","Perseguir la nota de PageSpeed y olvidar lo importante: que se entienda qué ofreces y que el botón de contacto esté a mano.","Cambiar cosas a ciegas sin volver a medir. Analiza antes y después de cada cambio para saber qué ha funcionado."]],
+  ["h2","Velocidad y clientes: cómo encaja todo"],
+  ["p","Una web rápida no sirve de mucho si no deja claro qué haces y cómo contactarte. Lo ideal es pensar ambas cosas a la vez: diseño ligero, mensaje directo y un botón de WhatsApp siempre visible. En <a href=\"/blog/web-pequeno-negocio-whatsapp\">esta guía sobre qué debe tener la web de un pequeño negocio</a> te contamos el resto de piezas, y si además quieres que te encuentren en tu zona, échale un ojo a <a href=\"/blog/aparecer-en-google-negocio-local-cadiz\">cómo aparecer en Google con un negocio local en Cádiz</a>."],
+  ["h2","¿Tu web necesita algo más que un apaño?"],
+  ["p","Si tu web va lenta, está anticuada o directamente no tienes, nuestro <a href=\"/lanzamiento\">Pack Lanzamiento</a> incluye logo y una web ligera, pensada primero para móvil y con WhatsApp integrado, en 7 días por 490 €. Y si prefieres que revisemos lo que ya tienes, <a href=\"/#contacto\">cuéntanos tu caso</a> o escríbenos por <a href=\"https://wa.me/34640998402\" rel=\"noopener\">WhatsApp al 640 998 402</a>."]
+ ]
+},
+{
  "slug": "ia-para-pequenos-negocios-usos-practicos",
  "title": "IA para pequeños negocios: 7 usos prácticos para empezar ya",
  "description": "Cómo usar la inteligencia artificial en tu pequeño negocio o como autónomo: textos, atención al cliente, presupuestos e ideas, con cuidado y sin complicarte.",
