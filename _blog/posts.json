@@ -1,5 +1,37 @@
 [
 {
+ "slug": "aviso-legal-privacidad-cookies-web-negocio",
+ "title": "Aviso legal, privacidad y cookies: lo que necesita tu web",
+ "description": "Qué textos legales debe tener la web de un pequeño negocio o autónomo en España: aviso legal, política de privacidad y cookies, explicado sin jerga.",
+ "date": "2026-12-28",
+ "category": "Diseño web",
+ "image": "/assets/evolucion-02.webp",
+ "image_alt": "Proceso de diseño de una web en Cotinusa Studio, donde también se preparan las páginas legales",
+ "body": [
+  ["p", "Cuando estrenas web, lo normal es pensar en el logo, las fotos y el botón de WhatsApp. Las páginas legales suelen quedarse para el final, copiadas de otra web o directamente sin hacer. Y son justo las que dan confianza a quien te escribe por primera vez y las que te evitan disgustos."],
+  ["p", "En esta guía te contamos, sin jerga, qué textos legales necesita la web de un pequeño negocio o autónomo en España, qué debe incluir cada uno y los errores más habituales. Sirve igual si tienes tienda en Cádiz que si trabajas desde casa en Barcelona y atiendes solo online. Es una orientación práctica, no asesoramiento jurídico: si tu caso es complejo (tienda online grande, datos de salud, menores), consúltalo con un profesional."],
+  ["h2", "1. Aviso legal: quién está detrás de la web"],
+  ["p", "La <a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758\" target=\"_blank\" rel=\"noopener\">Ley 34/2002 (LSSI)</a> obliga a quien ofrece servicios o productos por internet a dar a conocer de forma fácil y gratuita sus datos básicos. En la práctica, el aviso legal suele recoger:"],
+  ["ul", ["<strong>Nombre o razón social</strong> y <strong>NIF</strong>.", "<strong>Domicilio</strong>. Si no tienes local abierto al público, se indica el domicilio que figura en tus datos fiscales o de la empresa; no hace falta inventarse una oficina.", "<strong>Email de contacto</strong> u otra vía de comunicación directa y efectiva.", "<strong>Datos registrales</strong> si eres sociedad (Registro Mercantil) y, si tu profesión es colegiada, el colegio y el título.", "Precios claros, indicando si incluyen impuestos y gastos de envío, cuando los muestres."]],
+  ["p", "Si te da reparo publicar tu dirección personal por trabajar desde casa, coméntalo con tu gestoría: hay opciones como fijar un domicilio profesional o de una sociedad, pero conviene hacerlo bien y no esconder los datos."],
+  ["h2", "2. Política de privacidad: qué haces con los datos"],
+  ["p", "En cuanto tu web recoge datos personales (un formulario de contacto, una suscripción, una reserva), el <a href=\"https://eur-lex.europa.eu/eli/reg/2016/679/oj\" target=\"_blank\" rel=\"noopener\">Reglamento General de Protección de Datos (RGPD)</a> exige informar a esas personas. La política de privacidad debe explicar, en lenguaje sencillo:"],
+  ["ul", ["Quién es el responsable de los datos y cómo contactarle.", "Para qué usas los datos (responder consultas, enviar presupuestos, newsletter...) y con qué base legal.", "Cuánto tiempo los guardas.", "Si se los cedes a alguien o usas proveedores que los tratan (hosting, email, herramientas de reservas).", "Cómo pueden ejercer sus derechos: acceso, rectificación, supresión, oposición, etc., y que pueden reclamar ante la AEPD."]],
+  ["p", "Junto al formulario, añade un resumen breve de esta información con un enlace a la política completa. Y si quieres enviar novedades o promociones, pide un consentimiento aparte y sin casilla marcada de antemano."],
+  ["p", "Si tu negocio funciona sobre todo por WhatsApp, recuerda que los datos que te llegan por ahí también son datos de clientes. Menciona ese canal en tu política si lo enlazas desde la web. Te contamos más sobre cómo organizarlo en <a href=\"/blog/whatsapp-business-respuestas-automaticas\">WhatsApp Business: cómo automatizar respuestas</a>."],
+  ["h2", "3. Cookies: el famoso banner"],
+  ["p", "Las cookies técnicas, las imprescindibles para que la web funcione, no necesitan consentimiento. Las de analítica, publicidad o las que añaden servicios de terceros (vídeos incrustados, mapas, píxeles de redes sociales) normalmente sí. Según la <a href=\"https://www.aepd.es/guias/guia-cookies.pdf\" target=\"_blank\" rel=\"noopener\">guía sobre el uso de las cookies de la AEPD</a>, actualizada en 2023:"],
+  ["ul", ["Aceptar y rechazar deben aparecer al mismo nivel y con un formato igual de visible. Rechazar no puede ser más difícil que aceptar.", "No vale entender que alguien acepta solo porque sigue navegando.", "Debe haber una política de cookies que explique cuáles usas, para qué y de quién son.", "El usuario tiene que poder cambiar de opinión en cualquier momento."]],
+  ["p", "Estos criterios son exigibles desde enero de 2024, como explica <a href=\"https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-actualiza-guia-cookies-para-adaptarla-a-nuevas-directrices-cepd\" target=\"_blank\" rel=\"noopener\">la propia AEPD</a>. Un truco práctico: cuantas menos herramientas de terceros cargues, más sencillo será tu banner y, de paso, más rápida irá la web. Si eso te preocupa, echa un ojo a <a href=\"/blog/web-lenta-movil-como-mejorarla\">cómo mejorar una web lenta en el móvil</a>."],
+  ["h2", "4. Si vendes online, condiciones de contratación"],
+  ["p", "Si cobras desde la web (tienda online, reservas con pago, cursos), necesitas además unas condiciones generales: proceso de compra, plazos de entrega, formas de pago, garantías y derecho de desistimiento. Si solo recibes consultas y cierras el trabajo por WhatsApp o email, normalmente te basta con aviso legal, privacidad y cookies."],
+  ["h2", "Errores habituales"],
+  ["ol", ["Copiar los textos de otra web, con el nombre de otra empresa dentro.", "Usar una plantilla genérica que habla de tratamientos que no haces y olvida los que sí.", "Tener un banner de cookies que solo deja aceptar.", "Dejar los enlaces legales escondidos: lo habitual es ponerlos en el pie de todas las páginas.", "No revisarlos nunca cuando añades una herramienta nueva, como un chat, un píxel o un sistema de reservas."]],
+  ["h2", "Una web lista para recibir clientes, también por dentro"],
+  ["p", "En Cotinusa Studio, estudio de Cádiz y Barcelona que trabaja 100 % online, preparamos cada web con la estructura de páginas legales, el banner de cookies y los enlaces en su sitio, para que tú o tu gestoría solo tengáis que revisar los datos. Con el <a href=\"/lanzamiento\">Pack Lanzamiento</a> tienes logo y web con WhatsApp en 7 días por 490 €. Si prefieres contarnos tu proyecto antes, <a href=\"/#contacto\">escríbenos</a> o mándanos un WhatsApp al 640 998 402 y lo vemos por videollamada."]
+ ]
+},
+{
  "slug": "nombre-para-negocio-como-elegirlo",
  "title": "Nombre para tu negocio: cómo elegirlo y comprobar que está libre",
  "description": "Cómo elegir un buen nombre para tu negocio o marca y comprobar que está libre en marcas, dominio .es y redes antes de hacer el logo.",
